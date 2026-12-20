@@ -1,0 +1,15 @@
+{
+  "duration_seconds": 30,
+  "intro_animation": true,
+  "intro_seconds": 0.8,
+  "intro_start_scale": 0.88,
+  "fade_seconds": 1.2,
+  "games": [
+    {
+      "name": "Example game",
+      "process_name": "MonsterHunterWilds.exe",
+      "steam_app_id": 2246340,
+      "duration_seconds": 45
+    }
+  ]
+}

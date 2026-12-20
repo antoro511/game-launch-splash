@@ -1,0 +1,10 @@
+cache/
+*.log
+__pycache__/
+dist/
+build/
+*.spec
+# Artwork is never bundled; keep local images out of the repo
+*.jpg
+*.jpeg
+*.png
